@@ -1,1 +1,1 @@
-Lista
+SELECT * FROM cor_empresa_beneficiada LEFT JOIN cat_empresa USING(id_cat_empresa) WHERE id_cat_convocatoria IN(59,69)
